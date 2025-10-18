@@ -7,7 +7,7 @@
 <body>
 <h1>Welcome</h1>
 <p>Click the button below</p>
-<a href="/applicant" class="btn">find</a>
+<a href="/applicant" class="btn">find me</a>
     
 </body>
 </html>
